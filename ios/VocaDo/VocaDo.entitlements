@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  VocaDo.entitlements
+  
+  IMPORTANT: The com.apple.developer.usernotifications.critical-alerts entitlement
+  requires explicit approval from Apple. Submit a request at:
+  https://developer.apple.com/contact/request/notifications-critical-alerts-entitlement/
+  
+  Without this entitlement the app will still work normally;
+  alarms just won't bypass the silent switch.
+-->
+<plist version="1.0">
+<dict>
+    <!-- Allows alarms to sound even on silent / Do Not Disturb -->
+    <!-- Requires Apple approval — see comment above -->
+    <key>com.apple.developer.usernotifications.critical-alerts</key>
+    <true/>
+
+    <!-- Required for background audio (alarm playback) -->
+    <key>com.apple.developer.usernotifications.communication</key>
+    <true/>
+</dict>
+</plist>
